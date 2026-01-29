@@ -1,0 +1,5 @@
+TO DO:
+
+Search helpers for amount and date using Filters during manual matching.
+
+Better window features to be movable or fuse into the summary pane.
